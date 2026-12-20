@@ -1,0 +1,13 @@
+def calculate_trip_liters(distance,  consumption):
+    total_liters = distance * (consumption / 100)
+    return total_liters
+distance = float(input("Введите расстояние (км), которое вам нужно: "))
+consumption = float(input("Сколько литров на 100 км нужно машине: "))
+liters_needed = calculate_trip_liters(distance, consumption)
+print(f"Нужно бензина: {liters_needed:.2f} л")
+def  calculate_trip_cost (liters_needed, PRICE):
+    total_cost = liters_needed * PRICE
+    return total_cost
+PRICE = 49.5
+cost =  calculate_trip_cost (liters_needed, PRICE)
+print(f"Стоимость: {cost:.2f} руб.")
